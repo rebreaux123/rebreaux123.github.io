@@ -88,7 +88,7 @@ This link shows the top 5 states that foreigners traveled to in 2024. Typically,
 
 ***Colorado In-Migration flow***
 
-[Visualization 1](inmigration.png)
+![Visualization 1](inmigration.png)
 ***Summary***
 2024 Colorado Inbound Migration: Texas takes the #1 spot, showing that most people moving here are coming from nearby states. At the same time, distance isn't stopping everyone else; coastal, showing Colorado is drawing people from across half of the highlighted states are along the coasts, proving Colorado is drawing people in from all over the country.
 
